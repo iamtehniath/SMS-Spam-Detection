@@ -108,4 +108,7 @@ This project uses the **SMS Spam Collection** dataset from the UCI Machine Learn
 
 ## Author
 
-Add your name, GitHub profile, and LinkedIn profile here before publishing.
+**Mohammad Shama Tehniath**
+
+- GitHub: [iamtehniath](https://github.com/iamtehniath)
+- LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/mohammad-shama-tehniath-329556357)
