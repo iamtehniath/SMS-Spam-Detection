@@ -399,11 +399,11 @@ metric_col1, metric_col2, metric_col3, metric_col4 = st.columns(4)
 with metric_col1:
    st.metric("Test Accuracy", "98.65%")
 with metric_col2:
-    st.metric("Spam Precision", "99%")
+    st.metric("Spam Precision", "98.55%")
 with metric_col3:
-    st.metric("Spam Recall", "91%")
+    st.metric("Spam Recall", "91.28%")
 with metric_col4:
-    st.metric("Spam F1-Score", "95%")
+    st.metric("Spam F1-Score", "94.77%")
 
 st.markdown(
     "**Model:** Multinomial Naive Bayes  &nbsp;|&nbsp; "
